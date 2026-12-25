@@ -10,7 +10,9 @@ orientation = portrait
 fullscreen = 1
 android.api = 34
 android.minapi = 24
-android.build_tools_version = 34.0.0
+android.sdk_path = /usr/local/lib/android/sdk
+android.skip_update = True
+android.accept_sdk_license = True
 
 [buildozer]
 log_level = 2
